@@ -1,0 +1,7 @@
+param,label,S1,ST
+delta,Erosión por Sobrecarga ($\delta$),0.286,0.332
+lambda,Frecuencia de Auditoría ($\lambda$),0.26,0.305
+kappa,Acoplamiento Punitivo ($\kappa$),0.208,0.251
+tau,Tiempo de Recuperación ($\tau$),0.1,0.117
+gamma,Decaimiento del Gaming ($\gamma$),0.047,0.058
+mu,Amplificación del Proxy ($\mu$),0.017,0.023
